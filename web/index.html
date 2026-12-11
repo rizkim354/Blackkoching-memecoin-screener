@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BK Memecoin Screener</title>
+<style>
+:root{--bg:#0b0d12;--p:#12151d;--ln:#232836;--tx:#e8eaf1;--mu:#8890a4;--g:#35e0a1;--r:#ff5d73;--b:#4cc9f0;--y:#ffc857;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.w{max-width:980px;margin:0 auto;padding:12px}
+.card{background:var(--p);border:1px solid var(--ln);border-radius:14px;padding:12px;margin-bottom:12px}
+h1{font:700 20px/1.1 system-ui,sans-serif;margin:0}
+h2{font-size:12px;color:var(--mu);margin:0 0 8px;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.mu{color:var(--mu);font-size:12px}.g{color:var(--g)}.r{color:var(--r)}.b{color:var(--b)}.y{color:var(--y)}
+a{color:var(--b)}
+button{background:transparent;color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer}
+button.on{border-color:var(--b);color:var(--b)}
+button:focus-visible{outline:2px solid var(--b)}
+.it{border-top:1px solid var(--ln);padding:10px 0}
+.it:first-child{border-top:0}
+.hd{display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.tag{font-size:10px;padding:1px 6px;border-radius:5px;border:1px solid currentColor;white-space:nowrap}
+.fs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:6px}
+.f{font-size:11px;color:var(--mu)}.f i{display:block;height:4px;border-radius:3px;background:#1a1e29;margin-top:2px;overflow:hidden}.f i u{display:block;height:100%;background:var(--b)}
+pre{white-space:pre-wrap;margin:8px 0 0;font:inherit;font-size:12px}
+.err{color:var(--r);font-size:12px}
+.note{font-size:12px;color:var(--y)}
+</style>
+</head>
+<body>
+<div class="w">
+ <div class="card">
+  <div class="row"><div><h1>BK Memecoin Screener</h1><div class="mu" id="st">memuat data…</div></div>
+  <div class="row" id="ctl"></div></div>
+  <div class="mu" style="margin-top:8px">Aturan: sinyal masuk saja · SL 25% · TP1 +100% · TP2 +200% · token baru (&lt;6 jam) tidak otomatis jadi sinyal · hanya sinyal jika keamanan kontrak terverifikasi.</div>
+  <div class="note" style="margin-top:6px">Alat bantu screening, bukan saran finansial. Memecoin bisa kehilangan seluruh modal. Tidak ada eksekusi order di sini.</div>
+  <div class="err" id="er"></div>
+ </div>
+ <div class="card"><h2>Sinyal (dipantau otomatis)</h2><div id="sg" class="mu">memuat…</div></div>
+ <div class="card"><h2>Kandidat hasil scan</h2><div id="cd" class="mu">memuat…</div></div>
+ <div class="card"><h2>Rekap harian</h2><div id="rc"></div></div>
+ <p class="mu">Data dibaca dari <code>data/latest.json</code>, <code>data/signals.json</code>, dan <code>data/recap.md</code>. Jalankan <code>npm run scan</code> untuk memperbarui.</p>
+</div>
+<script>
+(function(){
+var CH={solana:{n:"SOL"},bsc:{n:"BNB"},ethereum:{n:"ETH"}};
+var filt="all",latest=null,sigs=[],recap="",busy=false;
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function px(p){return !isFinite(p)?"-":p>=1?p.toFixed(3):p.toPrecision(3)}
+function fmt(n){return n>=1e6?(n/1e6).toFixed(2)+"M":n>=1e3?(n/1e3).toFixed(1)+"K":n.toFixed(0)}
+function dt(ms){var d=new Date(ms);function z(n){return String(n).padStart(2,"0")}return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())+" "+z(d.getHours())+":"+z(d.getMinutes())}
+function ago(h){return h<48?h.toFixed(0)+" jam":(h/24).toFixed(0)+" hari"}
+function get(u,type){return fetch(u,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status+" "+u);return type==="text"?r.text():r.json()})}
+function ctl(){
+ var h='<button id="rf">Muat ulang</button>';
+ ["all","solana","bsc","ethereum"].forEach(function(k){h+='<button data-k="'+k+'" class="'+(filt===k?"on":"")+'">'+(k==="all"?"Semua":CH[k].n)+'</button>'});
+ $("ctl").innerHTML=h;$("rf").onclick=load;
+ Array.prototype.forEach.call($("ctl").querySelectorAll("[data-k]"),function(b){b.onclick=function(){filt=b.getAttribute("data-k");ctl();draw()}});
+}
+function stat(s){return s.tp2?["TP2 +200%","g"]:s.sl?["SL -25%","r"]:s.tp1?["TP1 +100% (jalan)","g"]:["berjalan","b"]}
+function draw(){
+ if(!latest){return}
+ var ok=function(x){return filt==="all"||x.chain===filt};
+ var S=sigs.filter(ok).slice().reverse(),h="";
+ S.forEach(function(s){var st=stat(s),pc=(s.last/s.entry-1)*100;
+  h+='<div class="it"><div class="hd"><span>'+esc(s.sym)+' <span class="mu">'+(CH[s.chain]||{n:"?"}).n+' · skor '+s.score+'</span></span><span class="tag '+st[1]+'">'+st[0]+'</span></div>'+
+  '<div class="mu">entry '+px(s.entry)+' · sekarang '+px(s.last)+' ('+(pc>=0?"+":"")+pc.toFixed(1)+'%) · SL '+px(s.entry*0.75)+' · TP1 '+px(s.entry*2)+' · TP2 '+px(s.entry*3)+'</div>'+
+  '<div class="mu">'+dt(s.t)+(s.url?' · <a target="_blank" rel="noopener" href="'+esc(s.url)+'">chart</a>':'')+'</div></div>'});
+ $("sg").innerHTML=h||'<div class="mu">belum ada sinyal</div>';
+ var C=(latest.candidates||[]).filter(ok);h="";
+ var fk=[["sec","keamanan"],["liq","likuiditas"],["hold","holder"],["act","aktivitas"],["age","umur"],["dev","developer"],["nar","narasi"],["ctx","pasar"]];
+ C.forEach(function(c){var v=c.verdict||{label:"-",tone:"mu"};
+  h+='<div class="it"><div class="hd"><span>'+esc(c.sym)+' <span class="mu">'+(CH[c.chain]||{n:"?"}).n+' · skor '+Math.round(c.score)+'</span></span><span class="tag '+v.tone+'">'+esc(v.label)+'</span></div>'+
+  '<div class="mu">harga '+px(c.px)+' · liq $'+fmt(c.liq)+' · vol24 $'+fmt(c.v24)+' · umur '+ago(c.age)+'</div>'+
+  (c.flags&&c.flags.length?'<div class="r" style="font-size:12px">'+c.flags.map(esc).join(" · ")+'</div>':"")+
+  '<div class="fs">'+fk.map(function(k){var x=c.F[k[0]];x=x==null?0:x;return '<div class="f">'+k[1]+'<i><u style="width:'+Math.round(x)+'%"></u></i></div>'}).join("")+'</div></div>'});
+ $("cd").innerHTML=h||'<div class="mu">tidak ada kandidat</div>';
+ $("rc").innerHTML="<pre>"+esc(recap||latest.recap||"belum ada rekap")+"</pre>";
+}
+function load(){
+ if(busy)return;busy=true;$("er").textContent="";
+ Promise.all([
+   get("data/latest.json").catch(function(){return null}),
+   get("data/signals.json").catch(function(){return null}),
+   get("data/recap.md","text").catch(function(){return ""})
+ ]).then(function(rs){
+  latest=rs[0];sigs=Array.isArray(rs[1])?(rs[0]&&rs[0].signals?rs[0].signals:rs[1]):((rs[0]&&rs[0].signals)||[]);
+  recap=rs[2]||"";
+  if(!latest){$("st").textContent="belum ada data scan";$("sg").innerHTML='<div class="mu">jalankan <code>npm run scan</code></div>';$("cd").innerHTML='<div class="mu">jalankan <code>npm run scan</code></div>';$("rc").innerHTML="";return}
+  var s=latest.stats||{},e=(latest.errors||[]).length;
+  $("st").textContent="scan terakhir "+dt(latest.generatedAt)+" · "+((latest.durationMs||0)/1000).toFixed(1)+"s · "+s.passedFilter+" lolos filter · "+s.checked+" dicek";
+  $("er").textContent=e?e+" error API (satu API gagal tidak menghentikan scan). Lihat data/latest.json.":"";
+  draw();
+ }).catch(function(err){$("er").textContent="gagal memuat data: "+err.message}).then(function(){busy=false});
+}
+ctl();load();
+setInterval(load,60000);
+})();
+</script>
+</body>
+</html>

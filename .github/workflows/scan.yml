@@ -1,0 +1,85 @@
+name: Scan memecoin
+
+# Scan otomatis di server GitHub, tidak butuh PC menyala.
+# Setelah scan, halaman web dipublikasikan ke GitHub Pages.
+# Jadwal memakai jam UTC. GitHub bisa menunda jadwal beberapa menit saat server sibuk.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+# Jangan jalankan dua scan sekaligus.
+concurrency:
+  group: scan-memecoin
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Ambil kode
+        uses: actions/checkout@v4
+
+      - name: Pasang Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Jalankan scan
+        run: npm run scan
+
+      - name: Simpan data ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/signals.json data/recap.md
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan data. Tidak ada commit."
+            exit 0
+          fi
+          git commit -m "data: scan $(date -u +'%Y-%m-%dT%H:%MZ')"
+          git pull --rebase --autostash
+          git push
+
+  pages:
+    # Tetap publikasikan halaman walau scan gagal, memakai data terakhir yang tersimpan.
+    needs: scan
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Ambil kode terbaru (termasuk data hasil scan)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Susun isi situs
+        run: |
+          mkdir -p _site/data
+          cp web/index.html _site/index.html
+          cp data/latest.json data/signals.json _site/data/
+          if [ -f data/recap.md ]; then cp data/recap.md _site/data/; fi
+          ls -R _site
+
+      - name: Siapkan Pages
+        uses: actions/configure-pages@v5
+
+      - name: Unggah situs
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Publikasikan
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,17 @@
+{
+  "name": "bk-memecoin-screener",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tim screening memecoin: pengumpul data, penyaring, pemeriksa keamanan, penilai skor, verdict, pemantau sinyal, rekap. Tanpa API key, tanpa eksekusi order.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "scan": "node src/cli.js scan",
+    "loop": "node src/cli.js loop",
+    "serve": "node src/cli.js serve",
+    "recap": "node src/cli.js recap",
+    "test": "node --test test/*.test.js"
+  }
+}
