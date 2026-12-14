@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797178196789,
-  "finishedAt": 1797178252832,
-  "durationMs": 56043,
+  "generatedAt": 1797217810830,
+  "finishedAt": 1797217822129,
+  "durationMs": 11299,
   "rules": {
     "sl": 0.75,
     "tp1": 2,
@@ -33,41 +33,15 @@
     "ethereum"
   ],
   "stats": {
-    "discovered": 45,
-    "pairs": 45,
+    "discovered": 49,
+    "pairs": 49,
     "passedFilter": 15,
     "checked": 12,
-    "securityFailures": 5,
-    "newSignals": 0,
-    "sourceErrors": 5
+    "securityFailures": 0,
+    "newSignals": 6,
+    "sourceErrors": 0
   },
-  "errors": [
-    {
-      "api": "security:solana",
-      "message": "batas waktu habis",
-      "token": "wizardcat (6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump)"
-    },
-    {
-      "api": "security:solana",
-      "message": "HTTP 400",
-      "token": "QI (8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ)"
-    },
-    {
-      "api": "security:solana",
-      "message": "HTTP 400",
-      "token": "METH (2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH)"
-    },
-    {
-      "api": "security:solana",
-      "message": "batas waktu habis",
-      "token": "CBUCKS (DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump)"
-    },
-    {
-      "api": "security:solana",
-      "message": "batas waktu habis",
-      "token": "FUNNY (GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump)"
-    }
-  ],
+  "errors": [],
   "candidates": [
     {
       "chain": "bsc",
@@ -75,26 +49,26 @@
       "sym": "RATS",
       "nm": "RATS",
       "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-      "px": 1.807e-9,
-      "liq": 130476.46,
-      "v24": 232106.88,
-      "mc": 741010,
-      "age": 126.0999413888889,
-      "ch1": 8.06,
+      "px": 1.962e-9,
+      "liq": 136228.95,
+      "v24": 423410.65,
+      "mc": 804353,
+      "age": 137.10384166666665,
+      "ch1": 2.59,
       "F": {
-        "liq": 65.61953912969413,
-        "act": 66.56011556506459,
+        "liq": 66.72172995645987,
+        "act": 100,
         "age": 100,
         "nar": 90,
         "sec": 100,
         "hold": 100,
         "dev": 99.96,
-        "ctx": 40.3
+        "ctx": 48.4
       },
       "flags": [],
       "hard": false,
       "verified": true,
-      "score": 82.9,
+      "score": 88.8,
       "verdict": {
         "code": "SINYAL",
         "label": "SINYAL",
@@ -103,30 +77,30 @@
     },
     {
       "chain": "solana",
-      "addr": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-      "sym": "hacked",
-      "nm": "hacked",
-      "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
-      "px": 0.0001765,
-      "liq": 30296.08,
-      "v24": 342182.05,
-      "mc": 174667,
-      "age": 434.0988302777778,
-      "ch1": 1.49,
+      "addr": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "sym": "ZOGE",
+      "nm": "ZOGE",
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "px": 0.001195,
+      "liq": 69623.36,
+      "v24": 92443.04,
+      "mc": 1195286,
+      "age": 148.652175,
+      "ch1": 0.5,
       "F": {
-        "liq": 28.316849347926233,
-        "act": 50,
+        "liq": 49.573822256473115,
+        "act": 72.12931598436693,
         "age": 100,
         "nar": 85,
         "sec": 99,
         "hold": 100,
         "dev": 100,
-        "ctx": 40.3
+        "ctx": 48.4
       },
       "flags": [],
       "hard": false,
       "verified": true,
-      "score": 74.1,
+      "score": 81.4,
       "verdict": {
         "code": "SINYAL",
         "label": "SINYAL",
@@ -134,31 +108,97 @@
       }
     },
     {
-      "chain": "bsc",
-      "addr": "0x67B8CADfF32994ab5cC22B884a32bec874357777",
-      "sym": "丁未",
-      "nm": "Goatcoin",
-      "url": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
-      "px": 0.0001263,
-      "liq": 31597.19,
-      "v24": 202314.31,
-      "mc": 126387,
-      "age": 43.80077472222222,
-      "ch1": -19.59,
+      "chain": "solana",
+      "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "sym": "CBUCKS",
+      "nm": "Cartoon Money",
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "px": 0.002272,
+      "liq": 172990.2,
+      "v24": 37467.42,
+      "mc": 2141262,
+      "age": 1640.6716194444443,
+      "ch1": -3.17,
       "F": {
-        "liq": 29.391085980983195,
-        "act": 75,
-        "age": 70.09173076599326,
+        "liq": 72.82479416348393,
+        "act": 53.6097825194722,
+        "age": 100,
         "nar": 75,
-        "sec": 100,
-        "hold": 83.49366049460237,
+        "sec": 99,
+        "hold": 100,
         "dev": 100,
-        "ctx": 40.3
+        "ctx": 48.4
       },
       "flags": [],
       "hard": false,
       "verified": true,
-      "score": 72.5,
+      "score": 81.1,
+      "verdict": {
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
+      }
+    },
+    {
+      "chain": "solana",
+      "addr": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+      "sym": "Rizzmas",
+      "nm": "Rizzmas",
+      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+      "px": 0.000001114,
+      "liq": 185751.12,
+      "v24": 261772.42,
+      "mc": 553530,
+      "age": 26049.06634166667,
+      "ch1": 8.14,
+      "F": {
+        "liq": 74.64302594417263,
+        "act": 33.625986992744274,
+        "age": 100,
+        "nar": 100,
+        "sec": 93,
+        "hold": 100,
+        "dev": 100,
+        "ctx": 48.4
+      },
+      "flags": [
+        "Mutable metadata"
+      ],
+      "hard": false,
+      "verified": true,
+      "score": 79.7,
+      "verdict": {
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
+      }
+    },
+    {
+      "chain": "solana",
+      "addr": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+      "sym": "HOGE",
+      "nm": "Hogecoin",
+      "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
+      "px": 0.000299,
+      "liq": 72343.86,
+      "v24": 157552.12,
+      "mc": 285708,
+      "age": 692.2335638888889,
+      "ch1": -4.75,
+      "F": {
+        "liq": 50.55303984625274,
+        "act": 49.34052775016509,
+        "age": 100,
+        "nar": 100,
+        "sec": 99,
+        "hold": 100,
+        "dev": 100,
+        "ctx": 48.4
+      },
+      "flags": [],
+      "hard": false,
+      "verified": true,
+      "score": 79.6,
       "verdict": {
         "code": "SINYAL",
         "label": "SINYAL",
@@ -171,266 +211,96 @@
       "sym": "AU79",
       "nm": "AU79",
       "url": "https://dexscreener.com/solana/cqmwcyb7fgor8z7as56yxbqzwjy7mnactmj6wulhgv5h",
-      "px": 0.0009515,
-      "liq": 139175.18,
-      "v24": 58104.21,
-      "mc": 951569,
-      "age": 12236.236330277778,
-      "ch1": 2.38,
+      "px": 0.001033,
+      "liq": 145202.9,
+      "v24": 34559.86,
+      "mc": 1033253,
+      "age": 12247.240230555555,
+      "ch1": 4.54,
       "F": {
-        "liq": 67.26834068630487,
-        "act": 6.958162367744018,
+        "liq": 68.35148765900347,
+        "act": 44.44303732750452,
         "age": 100,
         "nar": 75,
-        "sec": 79,
+        "sec": 99,
         "hold": 100,
         "dev": 100,
-        "ctx": 40.3
-      },
-      "flags": [
-        "Missing metadata"
-      ],
-      "hard": true,
-      "verified": true,
-      "score": 68.5,
-      "verdict": {
-        "code": "TOLAK",
-        "label": "TOLAK",
-        "tone": "r"
-      }
-    },
-    {
-      "chain": "bsc",
-      "addr": "0xbCFf5BE89cB1Ee282E74D9350dfC803300bc7777",
-      "sym": "FAIR",
-      "nm": "Fair",
-      "url": "https://dexscreener.com/bsc/0x0c31d885b1c5bf06f04ecda9b9b94251a9a77386",
-      "px": 0.00005372,
-      "liq": 18242.39,
-      "v24": 336495.21,
-      "mc": 53722,
-      "age": 25.9435525,
-      "ch1": -17.12,
-      "F": {
-        "liq": 15.35774918677907,
-        "act": 79.6875,
-        "age": 51.15225265151515,
-        "nar": 75,
-        "sec": 100,
-        "hold": 71.15457434634268,
-        "dev": 100,
-        "ctx": 40.3
+        "ctx": 48.4
       },
       "flags": [],
       "hard": false,
       "verified": true,
-      "score": 68,
+      "score": 79.1,
       "verdict": {
-        "code": "PANTAU",
-        "label": "PANTAU",
-        "tone": "mu"
-      }
-    },
-    {
-      "chain": "bsc",
-      "addr": "0x1FF7C463c57396646BDD57C4fbCF2bc4805f7777",
-      "sym": "LEMB",
-      "nm": "Lemb the Glow",
-      "url": "https://dexscreener.com/bsc/0xf28e4029d34a05e2a075d51b57b81e88a0ec91de",
-      "px": 0.0001218,
-      "liq": 30483.8,
-      "v24": 277967.52,
-      "mc": 121836,
-      "age": 2.4835525,
-      "ch1": 226,
-      "F": {
-        "liq": 28.47465315399275,
-        "act": 68.3569611050527,
-        "age": 0,
-        "nar": 75,
-        "sec": 100,
-        "hold": 55.49918741313165,
-        "dev": 90.9692,
-        "ctx": 40.3
-      },
-      "flags": [],
-      "hard": false,
-      "verified": true,
-      "score": 60.7,
-      "verdict": {
-        "code": "TERLALU BARU",
-        "label": "TERLALU BARU",
-        "tone": "y"
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
       }
     },
     {
       "chain": "solana",
-      "addr": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
-      "sym": "wizardcat",
-      "nm": "Wizard Cat",
-      "url": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach",
-      "px": 0.00005636,
-      "liq": 15409.51,
-      "v24": 90917.4,
-      "mc": 53443,
-      "age": 452.2971636111111,
-      "ch1": -21.94,
+      "addr": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+      "sym": "snowball",
+      "nm": "snowball",
+      "url": "https://dexscreener.com/solana/4kfhwqcsjwsrtq19flzfym3cgn4oasaj7zciuofx16ks",
+      "px": 0.0004746,
+      "liq": 109372.11,
+      "v24": 747935.52,
+      "mc": 446159,
+      "age": 8649.193563888888,
+      "ch1": -5.94,
       "F": {
-        "liq": 11.046401706192723,
-        "act": 99.99999999999999,
-        "age": 100,
-        "nar": 100,
-        "sec": null,
-        "hold": 50,
-        "dev": 50,
-        "ctx": 40.3
-      },
-      "flags": [
-        "cek keamanan gagal"
-      ],
-      "hard": false,
-      "verified": false,
-      "score": 60.7,
-      "verdict": {
-        "code": "PANTAU (keamanan belum terverifikasi)",
-        "label": "PANTAU (keamanan belum terverifikasi)",
-        "tone": "y"
-      }
-    },
-    {
-      "chain": "bsc",
-      "addr": "0xBA0C122Ad2420756A408A1B3Ef421b9159cb8b8d",
-      "sym": "IGNIS",
-      "nm": "IGNIS",
-      "url": "https://dexscreener.com/bsc/0xa9c4708ea9a95f1e15fbf57bf8ae4c61397b4d9b",
-      "px": 1.635e-7,
-      "liq": 27708.8,
-      "v24": 54155.64,
-      "mc": 43545,
-      "age": 23.661885833333333,
-      "ch1": -4.56,
-      "F": {
-        "liq": 26.036336350781397,
-        "act": 45.50959581639096,
-        "age": 48.732303156565656,
-        "nar": 90,
-        "sec": 70,
-        "hold": 47.69520989222636,
-        "dev": 100,
-        "ctx": 40.3
-      },
-      "flags": [
-        "bisa mint"
-      ],
-      "hard": false,
-      "verified": true,
-      "score": 57.4,
-      "verdict": {
-        "code": "PANTAU",
-        "label": "PANTAU",
-        "tone": "mu"
-      }
-    },
-    {
-      "chain": "solana",
-      "addr": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-      "sym": "QI",
-      "nm": "Quantum Inu",
-      "url": "https://dexscreener.com/solana/cb4gfrgeitfu5qtxfrmiqzsavpwgbd3heor4cs2jfpn",
-      "px": 0.0002969,
-      "liq": 59102.35,
-      "v24": 56382.89,
-      "mc": 282920,
-      "age": 1571.3638302777779,
-      "ch1": -1.94,
-      "F": {
-        "liq": 45.3885146728618,
-        "act": 37.46841541767433,
-        "age": 100,
-        "nar": 100,
-        "sec": null,
-        "hold": 50,
-        "dev": 50,
-        "ctx": 40.3
-      },
-      "flags": [
-        "cek keamanan gagal"
-      ],
-      "hard": false,
-      "verified": false,
-      "score": 56.5,
-      "verdict": {
-        "code": "PANTAU (keamanan belum terverifikasi)",
-        "label": "PANTAU (keamanan belum terverifikasi)",
-        "tone": "y"
-      }
-    },
-    {
-      "chain": "solana",
-      "addr": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
-      "sym": "METH",
-      "nm": "mETH.markets",
-      "url": "https://dexscreener.com/solana/akwbeuv6j13zl11w7zqu3phzt1ytz5z2bcvs2aj8z412",
-      "px": 0.00004963,
-      "liq": 15576.83,
-      "v24": 183610.86,
-      "mc": 49637,
-      "age": 43.6110525,
-      "ch1": -1.31,
-      "F": {
-        "liq": 11.322298834854525,
-        "act": 95.3551912568306,
-        "age": 69.89051022727273,
-        "nar": 75,
-        "sec": null,
-        "hold": 50,
-        "dev": 50,
-        "ctx": 40.3
-      },
-      "flags": [
-        "cek keamanan gagal"
-      ],
-      "hard": false,
-      "verified": false,
-      "score": 54.5,
-      "verdict": {
-        "code": "PANTAU (keamanan belum terverifikasi)",
-        "label": "PANTAU (keamanan belum terverifikasi)",
-        "tone": "y"
-      }
-    },
-    {
-      "chain": "solana",
-      "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "sym": "CBUCKS",
-      "nm": "Cartoon Money",
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "px": 0.002578,
-      "liq": 184416.7,
-      "v24": 50208.37,
-      "mc": 2430347,
-      "age": 1629.6677191666668,
-      "ch1": -0.96,
-      "F": {
-        "liq": 74.45883802225897,
-        "act": 4.5375834545714495,
+        "liq": 61.11215238692402,
+        "act": 90.18912529550828,
         "age": 100,
         "nar": 85,
-        "sec": null,
-        "hold": 50,
-        "dev": 50,
-        "ctx": 40.3
+        "sec": 68,
+        "hold": 75,
+        "dev": 100,
+        "ctx": 48.4
       },
       "flags": [
-        "cek keamanan gagal"
+        "Single holder ownership"
       ],
       "hard": false,
-      "verified": false,
-      "score": 54.4,
+      "verified": true,
+      "score": 77.1,
       "verdict": {
-        "code": "PANTAU (keamanan belum terverifikasi)",
-        "label": "PANTAU (keamanan belum terverifikasi)",
-        "tone": "y"
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
+      }
+    },
+    {
+      "chain": "solana",
+      "addr": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+      "sym": "Vibed",
+      "nm": "Vibed",
+      "url": "https://dexscreener.com/solana/7qgtzqkl5r8f1z8iin9ygcpbfv6pmxp8sxf74y5sj3xf",
+      "px": 0.0001175,
+      "liq": 28911.34,
+      "v24": 262823.03,
+      "mc": 117320,
+      "age": 12.257730555555556,
+      "ch1": 14.47,
+      "F": {
+        "liq": 27.121660063315918,
+        "act": 95.71428571428571,
+        "age": 36.63698695286195,
+        "nar": 85,
+        "sec": 99,
+        "hold": 100,
+        "dev": 100,
+        "ctx": 48.4
+      },
+      "flags": [],
+      "hard": false,
+      "verified": true,
+      "score": 75.2,
+      "verdict": {
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
       }
     },
     {
@@ -439,32 +309,130 @@
       "sym": "FUNNY",
       "nm": "Funny Money",
       "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "px": 0.0004604,
-      "liq": 43605.44,
-      "v24": 39645.59,
-      "mc": 460489,
-      "age": 289.49383027777776,
-      "ch1": -1.76,
+      "px": 0.0005031,
+      "liq": 45708.45,
+      "v24": 59408.81,
+      "mc": 503159,
+      "age": 300.49773055555556,
+      "ch1": -0.32,
       "F": {
-        "liq": 37.620039593517234,
-        "act": 32.61438609108514,
+        "liq": 38.823323197749126,
+        "act": 37.990140577002954,
         "age": 100,
         "nar": 90,
-        "sec": null,
-        "hold": 50,
-        "dev": 50,
-        "ctx": 40.3
+        "sec": 99,
+        "hold": 100,
+        "dev": 100,
+        "ctx": 48.4
+      },
+      "flags": [],
+      "hard": false,
+      "verified": true,
+      "score": 75.2,
+      "verdict": {
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
+      }
+    },
+    {
+      "chain": "solana",
+      "addr": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+      "sym": "Snowloop",
+      "nm": "Snowloop",
+      "url": "https://dexscreener.com/solana/9gvjrn9utq5qkqtwxiu5aimgp2v9mgbgodbnc7d8v3zx",
+      "px": 0.001002,
+      "liq": 66847.89,
+      "v24": 1069117.58,
+      "mc": 1001703,
+      "age": 2.218008333333333,
+      "ch1": 38.85,
+      "F": {
+        "liq": 48.53457080338576,
+        "act": 100,
+        "age": 0,
+        "nar": 75,
+        "sec": 99,
+        "hold": 100,
+        "dev": 100,
+        "ctx": 48.4
+      },
+      "flags": [],
+      "hard": false,
+      "verified": true,
+      "score": 74.4,
+      "verdict": {
+        "code": "TERLALU BARU",
+        "label": "TERLALU BARU",
+        "tone": "y"
+      }
+    },
+    {
+      "chain": "solana",
+      "addr": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+      "sym": "PUNCH",
+      "nm": "Remember Punch",
+      "url": "https://dexscreener.com/solana/digumc14glt7egv9tg37qrb4aggpoytummqd1znk3pem",
+      "px": 0.0002721,
+      "liq": 39817.73,
+      "v24": 555683.02,
+      "mc": 272128,
+      "age": 66.05606388888889,
+      "ch1": -1.23,
+      "F": {
+        "liq": 35.2986174920322,
+        "act": 59.385113268608414,
+        "age": 93.69582533670032,
+        "nar": 80,
+        "sec": 71,
+        "hold": 100,
+        "dev": 100,
+        "ctx": 48.4
       },
       "flags": [
-        "cek keamanan gagal"
+        "Copycat token"
       ],
       "hard": false,
-      "verified": false,
-      "score": 53.6,
+      "verified": true,
+      "score": 70.6,
       "verdict": {
-        "code": "PANTAU (keamanan belum terverifikasi)",
-        "label": "PANTAU (keamanan belum terverifikasi)",
-        "tone": "y"
+        "code": "SINYAL",
+        "label": "SINYAL",
+        "tone": "g"
+      }
+    },
+    {
+      "chain": "solana",
+      "addr": "4QyhbX5xgY58VD9ZcXVJxbuiBTjLJeZsWDgmgg3mpump",
+      "sym": "UGR",
+      "nm": "UNITED GOLD RESERVE",
+      "url": "https://dexscreener.com/solana/aefg3vyw2jpc4bazvaaevvicevwmzr3vkehqqxhjwg52",
+      "px": 0.001578,
+      "liq": 123833.9,
+      "v24": 96557.62,
+      "mc": 1578856,
+      "age": 100.76689722222223,
+      "ch1": -2.52,
+      "F": {
+        "liq": 64.28467945427282,
+        "act": 62.9955825235793,
+        "age": 100,
+        "nar": 20,
+        "sec": 71,
+        "hold": 75,
+        "dev": 100,
+        "ctx": 48.4
+      },
+      "flags": [
+        "High holder correlation"
+      ],
+      "hard": false,
+      "verified": true,
+      "score": 67.6,
+      "verdict": {
+        "code": "PANTAU",
+        "label": "PANTAU",
+        "tone": "mu"
       }
     }
   ],
@@ -474,7 +442,7 @@
       "addr": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
       "sym": "RATS",
       "entry": 1.871e-9,
-      "last": 1.807e-9,
+      "last": 1.962e-9,
       "t": 1796955793763,
       "score": 88,
       "open": true,
@@ -518,7 +486,7 @@
       "addr": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "sym": "FUNNY",
       "entry": 0.0005017,
-      "last": 0.0004604,
+      "last": 0.0005031,
       "t": 1796955793763,
       "score": 79,
       "open": true,
@@ -532,7 +500,7 @@
       "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "sym": "CBUCKS",
       "entry": 0.00263,
-      "last": 0.002578,
+      "last": 0.002272,
       "t": 1796955793763,
       "score": 79,
       "open": true,
@@ -651,7 +619,7 @@
       "addr": "0x800D6AB0823546543127a5e95Ca466dd07a7FFfF",
       "sym": "MDC",
       "entry": 0.00009849,
-      "last": 0.00008393,
+      "last": 0.00008646,
       "t": 1797070806993,
       "score": 71,
       "open": true,
@@ -665,21 +633,22 @@
       "addr": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
       "sym": "wizardcat",
       "entry": 0.00007355,
-      "last": 0.00005636,
+      "last": 0.00004443,
       "t": 1797127950202,
       "score": 77,
-      "open": true,
+      "open": false,
       "tp1": false,
       "tp2": false,
-      "sl": false,
-      "url": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach"
+      "sl": true,
+      "url": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach",
+      "closedAt": 1797217810830
     },
     {
       "chain": "solana",
       "addr": "AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o",
       "sym": "AU79",
       "entry": 0.0009286,
-      "last": 0.0009515,
+      "last": 0.001033,
       "t": 1797127950202,
       "score": 76,
       "open": true,
@@ -702,7 +671,91 @@
       "sl": true,
       "url": "https://dexscreener.com/solana/akwbeuv6j13zl11w7zqu3phzt1ytz5z2bcvs2aj8z412",
       "closedAt": 1797178196789
+    },
+    {
+      "chain": "solana",
+      "addr": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "sym": "ZOGE",
+      "entry": 0.001195,
+      "last": 0.001195,
+      "t": 1797217810830,
+      "score": 81,
+      "open": true,
+      "tp1": false,
+      "tp2": false,
+      "sl": false,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye"
+    },
+    {
+      "chain": "solana",
+      "addr": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+      "sym": "Rizzmas",
+      "entry": 0.000001114,
+      "last": 0.000001114,
+      "t": 1797217810830,
+      "score": 80,
+      "open": true,
+      "tp1": false,
+      "tp2": false,
+      "sl": false,
+      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy"
+    },
+    {
+      "chain": "solana",
+      "addr": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+      "sym": "HOGE",
+      "entry": 0.000299,
+      "last": 0.000299,
+      "t": 1797217810830,
+      "score": 80,
+      "open": true,
+      "tp1": false,
+      "tp2": false,
+      "sl": false,
+      "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor"
+    },
+    {
+      "chain": "solana",
+      "addr": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+      "sym": "snowball",
+      "entry": 0.0004746,
+      "last": 0.0004746,
+      "t": 1797217810830,
+      "score": 77,
+      "open": true,
+      "tp1": false,
+      "tp2": false,
+      "sl": false,
+      "url": "https://dexscreener.com/solana/4kfhwqcsjwsrtq19flzfym3cgn4oasaj7zciuofx16ks"
+    },
+    {
+      "chain": "solana",
+      "addr": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+      "sym": "Vibed",
+      "entry": 0.0001175,
+      "last": 0.0001175,
+      "t": 1797217810830,
+      "score": 75,
+      "open": true,
+      "tp1": false,
+      "tp2": false,
+      "sl": false,
+      "url": "https://dexscreener.com/solana/7qgtzqkl5r8f1z8iin9ygcpbfv6pmxp8sxf74y5sj3xf"
+    },
+    {
+      "chain": "solana",
+      "addr": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+      "sym": "PUNCH",
+      "entry": 0.0002721,
+      "last": 0.0002721,
+      "t": 1797217810830,
+      "score": 71,
+      "open": true,
+      "tp1": false,
+      "tp2": false,
+      "sl": false,
+      "url": "https://dexscreener.com/solana/digumc14glt7egv9tg37qrb4aggpoytummqd1znk3pem"
     }
   ],
-  "recap": "REKAP SINYAL 2026-12-13\nTotal: 3 · TP: 0 · SL: 1 · berjalan: 2\n- wizardcat (SOL) entry 0.0000735 -> berjalan\n- AU79 (SOL) entry 0.000929 -> berjalan\n- METH (SOL) entry 0.0000910 -> SL -25%"
+  "recap": "REKAP SINYAL 2026-12-14\nTotal: 6 · TP: 0 · SL: 0 · berjalan: 6\n- ZOGE (SOL) entry 0.00120 -> berjalan\n- Rizzmas (SOL) entry 0.00000111 -> berjalan\n- HOGE (SOL) entry 0.000299 -> berjalan\n- snowball (SOL) entry 0.000475 -> berjalan\n- Vibed (SOL) entry 0.000117 -> berjalan\n- PUNCH (SOL) entry 0.000272 -> berjalan"
 }
