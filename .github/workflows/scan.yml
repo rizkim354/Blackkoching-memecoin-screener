@@ -68,6 +68,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp web/index.html _site/index.html
+          if [ -f web/terminal.html ]; then cp web/terminal.html _site/terminal.html; fi
           cp data/latest.json data/signals.json _site/data/
           if [ -f data/recap.md ]; then cp data/recap.md _site/data/; fi
           ls -R _site
