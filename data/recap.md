@@ -1,12 +1,7 @@
-# Rekap sinyal 2026-12-14
+# Rekap sinyal 2026-12-15
 
-Total: **6** · TP: **0** · SL: **1** · berjalan: **5**
+Total: **1** · TP: **0** · SL: **0** · berjalan: **1**
 
-- ZOGE (SOL) entry 0.00120 -> berjalan
-- Rizzmas (SOL) entry 0.00000111 -> berjalan
-- HOGE (SOL) entry 0.000299 -> berjalan
-- snowball (SOL) entry 0.000475 -> berjalan
-- Vibed (SOL) entry 0.000117 -> SL -25%
-- PUNCH (SOL) entry 0.000272 -> berjalan
+- PEARL (SOL) entry 0.000237 -> berjalan
 
 > Alat bantu screening, bukan saran finansial. Memecoin bisa kehilangan seluruh modal. Tidak ada eksekusi order.
