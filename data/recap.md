@@ -1,9 +1,8 @@
-# Rekap sinyal 2026-12-15
+# Rekap sinyal 2026-12-16
 
-Total: **3** · TP: **0** · SL: **1** · berjalan: **2**
+Total: **2** · TP: **0** · SL: **0** · berjalan: **2**
 
-- PEARL (SOL) entry 0.000237 -> SL -25%
-- LC (SOL) entry 0.000528 -> berjalan
-- Jesus (SOL) entry 0.000194 -> berjalan
+- UNCLEMILO (SOL) entry 0.000446 -> berjalan
+- wifmas (SOL) entry 0.000122 -> berjalan
 
 > Alat bantu screening, bukan saran finansial. Memecoin bisa kehilangan seluruh modal. Tidak ada eksekusi order.
