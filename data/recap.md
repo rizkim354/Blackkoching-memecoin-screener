@@ -1,14 +1,7 @@
-# Rekap sinyal 2026-12-18
+# Rekap sinyal 2026-12-19
 
-Total: **8** · TP: **0** · SL: **2** · berjalan: **6**
+Total: **1** · TP: **0** · SL: **0** · berjalan: **1**
 
-- ODALL (SOL) entry 0.000683 -> berjalan
-- DOOM (SOL) entry 0.000117 -> SL -25%
-- SLUSH (SOL) entry 0.000669 -> berjalan
-- DSP (SOL) entry 0.00164 -> berjalan
-- 榜一 (BNB) entry 0.000108 -> SL -25%
-- DAUNTLESS (SOL) entry 0.0000522 -> berjalan
-- JIMMY (SOL) entry 0.000197 -> berjalan
-- three (SOL) entry 0.000347 -> berjalan
+- RUNORA (BNB) entry 0.0000504 -> berjalan
 
 > Alat bantu screening, bukan saran finansial. Memecoin bisa kehilangan seluruh modal. Tidak ada eksekusi order.
