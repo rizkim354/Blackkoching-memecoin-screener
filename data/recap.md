@@ -1,10 +1,7 @@
-# Rekap sinyal 2026-12-31
+# Rekap sinyal 2027-01-01
 
-Total: **4** · TP: **0** · SL: **0** · berjalan: **4**
+Total: **0** · TP: **0** · SL: **0** · berjalan: **0**
 
-- KABUTO (SOL) entry 0.000314 -> berjalan
-- mimbo (SOL) entry 0.000173 -> berjalan
-- ZMASK (SOL) entry 0.0000530 -> berjalan
-- Cheese (SOL) entry 0.000120 -> berjalan
+_Belum ada sinyal hari ini._
 
 > Alat bantu screening, bukan saran finansial. Memecoin bisa kehilangan seluruh modal. Tidak ada eksekusi order.
